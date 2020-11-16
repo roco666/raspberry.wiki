@@ -5,6 +5,11 @@
 [abc](www.lemonde.fr)
 [chgc](https://www.lemonde.fr/)
 
+
+$-b \pm \sqrt{b^2 - 4ac} \over 2a$
+$x = a_0 + \frac{1}{a_1 + \frac{1}{a_2 + \frac{1}{a_3 + a_4}}}$
+$\forall x \in X, \quad \exists y \leq \epsilon$
+
 La broche GPIO (constituée de 40 pins) sert d'interface entre le SOC du Raspberry Pi et les [[Rendu1#Capteurs et actionneurs|capteurs et actionneurs]] qui permettent la confection d'automates et de projets de robotique que nous pouvons faire dans le cadre de nos cours. C'est à travers les pins du GPIO que le Raspberry Pi peut recevoir de l'information de capteurs et/ou actionner des moteurs, allumer des leds etc. 
 Nous commençons par présenter l’architecture de la broche, le rôle des différents pins et les connections avec le SOC (system on chip).
 Nous présentons ensuite en détails 4 capteurs et actionneurs ainsi que les protocoles de communication avec la Raspberry Pi :
