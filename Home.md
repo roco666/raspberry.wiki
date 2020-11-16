@@ -1,8 +1,9 @@
+[toc]
 # h1. Rendu 5, Projet personnel: étude de la broche GPIO de la Raspberry Pi.
 
 # h1. Résumé.
 [abc](www.lemonde.fr)
-
+[chgc](https://www.lemonde.fr/)
 
 La broche GPIO (constituée de 40 pins) sert d'interface entre le SOC du Raspberry Pi et les [[Rendu1#Capteurs et actionneurs|capteurs et actionneurs]] qui permettent la confection d'automates et de projets de robotique que nous pouvons faire dans le cadre de nos cours. C'est à travers les pins du GPIO que le Raspberry Pi peut recevoir de l'information de capteurs et/ou actionner des moteurs, allumer des leds etc. 
 Nous commençons par présenter l’architecture de la broche, le rôle des différents pins et les connections avec le SOC (system on chip).
