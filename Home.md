@@ -1,6 +1,6 @@
 [TOC]
 
-[[images/abc.jpg]]
+[[/images/abc.jpg]]
 
 <img src = “https://github.com/roco666/raspberry/wiki/images/abc.jpg” width =100 >
 
