@@ -2,7 +2,7 @@
 
 [[images/abc.jpg]]
 
-<img src = “images/abc.jpg” width =100 >
+<img src = “https://github.com/roco666/raspberry/wiki/images/abc.jpg” width =100 >
 
 
 ![hello](images/abc.jpg)
