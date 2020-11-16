@@ -1,4 +1,7 @@
-[toc]
+[TOC]
+
+
+
 # h1. Rendu 5, Projet personnel: étude de la broche GPIO de la Raspberry Pi.
 
 # h1. Résumé.
