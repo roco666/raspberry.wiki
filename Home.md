@@ -2,6 +2,8 @@
 
 [[images/abc.jpg]]
 
+<img src = “images/abc.jpg” width =100 >
+
 
 ![hello](images/abc.jpg)
 
