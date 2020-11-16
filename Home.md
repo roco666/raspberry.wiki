@@ -1,11 +1,11 @@
 [TOC]
 
-[[/images/abc.jpg]]
+[[.../images/abc.jpg]]
 
-<img src = “https://github.com/roco666/raspberry/wiki/images/abc.jpg” width =100 >
+<img src = “.../images/abc.jpg” width =100 >
 
 
-![hello](images/abc.jpg)
+![hello](.../images/abc.jpg)
 
 # h1. Rendu 5, Projet personnel: étude de la broche GPIO de la Raspberry Pi.
 
