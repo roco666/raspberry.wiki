@@ -1,3 +1,5 @@
+![sdfsf](https://github.com/roco666/raspberry/wiki/images/abc.jpg)
+
 [TOC]
 
 [[.../images/abc.jpg]]
