@@ -1,4 +1,4 @@
-![sdfsf](https://github.com/roco666/raspberry/wiki/images/abc.jpg)
+![sdfsf](https://github.com/roco666/raspberry.wiki/images/abc.jpg)
 
 [TOC]
 
