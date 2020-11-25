@@ -1,6 +1,6 @@
 ![sdfsf](https://raw.githubusercontent.com/wiki/roco666/raspberry/images/adafruit.jpg)
 
-![SID_import](images/abc.png)
+![SID_import](roco666/raspberry/images/abc.png)
 
 [TOC]
 
