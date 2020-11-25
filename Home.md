@@ -1,4 +1,4 @@
-![sdfsf](https://github.com/roco666/raspberry.wiki/images/abc.jpg)
+![sdfsf](https://raw.githubusercontent.com/wiki/roco666/raspberry/images/abc.jpg)
 
 ![SID_import](images/abc.png)
 
