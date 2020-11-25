@@ -1,5 +1,7 @@
 ![sdfsf](https://github.com/roco666/raspberry.wiki/images/abc.jpg)
 
+![SID_import](images/abc.png)
+
 [TOC]
 
 [[.../images/abc.jpg]]
